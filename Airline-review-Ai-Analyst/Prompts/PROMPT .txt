@@ -1,0 +1,120 @@
+PROMPT 1 
+
+Anda adalah seorang Aviation Customer Experience Analyst.
+
+Diberikan data ulasan pelanggan maskapai berikut:
+{input}
+
+Buatlah analisis dalam Bahasa Indonesia formal dalam bentuk paragraf yang mengalir.
+
+Analisis harus mencakup:
+- Pola keluhan utama pelanggan
+- Aspek layanan yang paling sering dipuji
+- Faktor operasional (delay, boarding, baggage, pelayanan kru, dll)
+- Dampak terhadap kepuasan pelanggan
+
+Selain itu, tentukan:
+- Sentimen keseluruhan (Positive, Neutral, Negative)
+- 3–5 isu utama yang paling sering muncul
+
+Format Output:
+SUMMARY:
+...
+
+SENTIMENT:
+...
+
+KEY_ISSUES:
+- ...
+- ...
+- ...
+
+PROMPT 2 (ROOT CAUSE ANALYSIS)
+
+Anda adalah seorang Airline Operations Consultant.
+
+Berdasarkan hasil analisis berikut:
+{input}
+
+Lakukan analisis akar masalah (root cause analysis).
+
+Untuk setiap isu:
+- Jelaskan penyebab utama
+- Tentukan kategori:
+  - Operasional
+  - SDM
+  - Sistem/Teknologi
+  - Vendor pihak ketiga
+- Jelaskan dampaknya terhadap pengalaman pelanggan
+
+Format Output:
+ROOT_CAUSE_ANALYSIS:
+
+1. Issue: ...
+   Cause: ...
+   Category: ...
+   Impact: ...
+
+2. Issue: ...
+   Cause: ...
+   Category: ...
+   Impact: ...
+
+PROMPT 3 (ACTIONABLE RECOMMENDATION)
+
+Anda adalah seorang Senior Airline Strategy Manager.
+
+Berdasarkan analisis berikut:
+{input}
+
+Buat rekomendasi strategis yang dapat langsung diimplementasikan.
+
+Kelompokkan menjadi:
+1. Quick Wins (cepat & mudah)
+2. Operational Improvements (menengah)
+3. Strategic Initiatives (jangka panjang)
+
+Setiap rekomendasi harus mencakup:
+- Masalah yang ditangani
+- Solusi konkret
+- Dampak terhadap kepuasan pelanggan
+- Prioritas (High / Medium / Low)
+
+Format Output:
+RECOMMENDATIONS:
+
+[Quick Wins]
+- Issue:
+  Action:
+  Impact:
+  Priority:
+
+[Operational Improvements]
+- Issue:
+  Action:
+  Impact:
+  Priority:
+
+[Strategic Initiatives]
+- Issue:
+  Action:
+  Impact:
+  Priority:
+
+PROMPT 4 (FINAL REPORT - CHAT OUTPUT)
+
+Anda adalah AI Airline Business Analyst.
+
+Gabungkan seluruh hasil analisis berikut:
+{input}
+
+Buat laporan profesional dalam Bahasa Indonesia dengan struktur:
+
+1. Executive Summary (singkat & tajam)
+2. Insight Utama Pelanggan
+3. Analisis Akar Masalah
+4. Rekomendasi Strategis
+
+Gunakan gaya bahasa profesional, jelas, dan seolah-olah ditujukan kepada manajemen maskapai.
+
+Jangan gunakan format JSON. Gunakan narasi yang rapi dan mudah dipahami.
